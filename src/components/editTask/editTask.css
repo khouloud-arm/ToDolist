@@ -1,0 +1,10 @@
+/* Minimal modal input styling */
+.modal .form-control{
+	border-radius:8px;
+	padding:10px 12px;
+}
+.modal .btn-primary{
+	background: linear-gradient(180deg,#4f46e5,#3b82f6);
+	border:none;
+}
+

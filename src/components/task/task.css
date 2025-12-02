@@ -1,0 +1,33 @@
+/* Task card styling */
+.task-card{
+	margin:10px 0;
+}
+.task-card .accordion-button{
+	/* translucent task header with slight blur */
+	background-color: rgba(255,255,255,0.03);
+	-webkit-backdrop-filter: blur(4px);
+	backdrop-filter: blur(4px);
+	border-radius:10px;
+	padding:12px 16px;
+	box-shadow: 0 8px 30px rgba(2,6,23,0.35);
+	color: inherit;
+}
+.task-card h4{
+	margin:0;
+	font-weight:600;
+}
+.task-card .accordion-body{
+	display:flex;
+	gap:8px;
+	align-items:center;
+}
+.task-card .btn{
+	border-radius:8px;
+}
+.task-card .btn-outline-success{
+	border-color: rgba(34,197,94,0.25);
+}
+.task-card .btn-outline-danger{
+	border-color: rgba(239,68,68,0.25);
+}
+

@@ -1,0 +1,7 @@
+// Action type constants used across actions and reducer
+// Using constants avoids typos when dispatching and handling actions
+export const ADD_TASK="ADD_TASK"
+export const DELETE_TASK="DELETE_TASK"
+export const EDIT_TASK="EDIT_TASK"
+export const DONE_TASK="DONE_TASK"
+export const SET_FILTER = "SET_FILTER"

@@ -1,0 +1,76 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+h1{
+  margin: 0 0 1rem 0;
+  font-size: 2.4rem;
+  color: var(--primary-600, #e9eef8);
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+}
+
+.app-container{
+  display:flex;
+  flex-direction:column;
+  gap:1.25rem;
+  align-items:center;
+}
+
+.app-bg{
+  width:100%;
+}
+
+/* Title design */
+.app-title{
+  margin: 0;
+  font-size: 2.6rem;
+  font-weight: 700;
+  background: linear-gradient(90deg,#7c3aed,#06b6d4,#60a5fa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  position: relative;
+  display: inline-block;
+}
+
+.app-title::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -10px;
+  height: 6px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(124,58,237,0.9), rgba(6,182,212,0.85));
+  transform-origin: left center;
+  animation: underline-slide 2.2s ease-in-out infinite;
+  opacity: 0.95;
+}
+
+.title-dot{
+  display:inline-block;
+  width:10px;
+  height:10px;
+  margin-left:8px;
+  vertical-align:middle;
+  border-radius:50%;
+  background: radial-gradient(circle at 30% 30%, #fff8, #7c3aed);
+  box-shadow: 0 4px 14px rgba(108,99,255,0.28);
+}
+
+.app-subtitle{
+  margin:8px 0 18px 0;
+  color: rgba(233,238,248,0.8);
+  font-weight:500;
+}
+
+@keyframes underline-slide{
+  0%{ transform: scaleX(0); opacity:0 }
+  40%{ transform: scaleX(1); opacity:0.95 }
+  80%{ transform: scaleX(1); opacity:0.95 }
+  100%{ transform: scaleX(0); opacity:0 }
+}
